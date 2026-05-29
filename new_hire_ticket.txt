@@ -1,0 +1,34 @@
+===================================================
+  ACME CORP — IT ONBOARDING TICKET
+  Ticket ID: ONB-2026-0042
+  Submitted: 2026-05-18
+===================================================
+
+Employee Information:
+  Full Name    : John Doe
+  Department   : Engineering
+  Role         : Senior Software Engineer
+  Start Date   : 2026-06-02
+  Manager      : Jane Smith (jane.smith@acmecorp.com)
+  Location     : Remote – US East
+
+Access Requirements (per Engineering Department Policy):
+  - GitHub Enterprise organisation: acmecorp-engineering
+  - AWS IAM account with EC2, S3, RDS read/write permissions
+  - Datadog monitoring access
+  - Notion Engineering workspace
+  - Slack channels: #engineering, #backend, #on-call-alerts
+  - Jira project: ENG-BACKEND
+  - VPN credentials (Tailscale)
+
+Equipment:
+  - MacBook Pro M3 (pre-provisioned, serial: MBP-2026-9831)
+  - YubiKey 5C NFC (required for 2FA)
+
+Notes:
+  John has a background in distributed systems and will be joining the
+  Platform Reliability sub-team. He needs AWS billing-read access as
+  well because he will be involved in FinOps reviews.
+
+Priority: HIGH
+===================================================
